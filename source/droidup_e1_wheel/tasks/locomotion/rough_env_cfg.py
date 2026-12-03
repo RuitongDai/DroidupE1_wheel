@@ -169,7 +169,7 @@ class E1WheelRoughEnvCfg(LocomotionVelocityRoughEnvCfg):
         self.rewards.joint_pos_penalty.params["asset_cfg"].joint_names = self.leg_joint_names
         self.rewards.wheel_vel_penalty = RewTerm(
             func=mdp.wheel_vel_penalty_without_cmd,
-            weight=-0.10,
+            weight=-0.00,
             params={
                 "asset_cfg": SceneEntityCfg("robot", joint_names=self.wheel_joint_names),
                 "command_name": "base_velocity",
