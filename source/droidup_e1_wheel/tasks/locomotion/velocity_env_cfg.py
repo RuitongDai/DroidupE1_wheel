@@ -642,6 +642,7 @@ class TerminationsCfg:
     """Termination terms for the MDP."""
 
     # MDP terminations
+    nan = DoneTerm(func=mdp.nan_detection, time_out=False)
     time_out = DoneTerm(func=mdp.time_out, time_out=True)
     # command_resample
     terrain_out_of_bounds = DoneTerm(

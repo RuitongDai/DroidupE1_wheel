@@ -39,6 +39,7 @@ __all__ = [
     "joint_pos_rel_without_wheel",
     "joint_power",
     "lin_vel_z_l2",
+    "nan_detection",
     "phase",
     "reset_root_state_uniform",
     "stand_still",
@@ -97,4 +98,5 @@ from .rewards import (
     wheel_vel_penalty,
     wheel_vel_penalty_without_cmd,
 )
+from .terminations import nan_detection
 from .utils import is_env_assigned_to_terrain, is_robot_on_terrain

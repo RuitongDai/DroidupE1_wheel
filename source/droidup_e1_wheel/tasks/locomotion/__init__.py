@@ -13,7 +13,7 @@ for terrain in ("Flat", "Rough"):
     ):
         gym.register(
             id=task_id,
-            entry_point="isaaclab.envs:ManagerBasedRLEnv",
+            entry_point=f"{__name__}.env:E1WheelEnv",
             disable_env_checker=True,
             kwargs={
                 "env_cfg_entry_point": f"{__name__}.{terrain.lower()}_env_cfg:E1Wheel{terrain}EnvCfg",
